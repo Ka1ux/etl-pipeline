@@ -1,5 +1,7 @@
 # 🛠️ Pipeline ETL (Extract · Transform · Load)
 
+![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green)
+
 Projeto de **Engenharia de Dados**: um pipeline ETL modular que lê dados brutos
 "sujos", limpa, transforma e carrega em um data warehouse local (SQLite),
 pronto para consumo por analistas.
@@ -59,3 +61,17 @@ LOAD: 3735 linhas gravadas em warehouse.db
 ## 💡 Próximos passos
 - Orquestração com Airflow / Prefect.
 - Cargas incrementais (só o que mudou) e particionamento por data.
+
+## 🧠 Habilidades demonstradas
+
+- Construção de **pipeline ETL** (Extract / Transform / Load)
+- Limpeza e padronização de dados
+- **Logging** e código modular
+- Carga de dados em banco (SQLite)
+
+---
+
+### 👤 Autor
+**Kauã Barroso** — Estudante de Engenharia de Computação, focado em Dados e IA.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kau%C3%A3barroso/)
