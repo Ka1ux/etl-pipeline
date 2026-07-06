@@ -1,6 +1,6 @@
 # 🛠️ Pipeline ETL (Extract · Transform · Load)
 
-![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green)
+![CI](https://github.com/Ka1ux/etl-pipeline/actions/workflows/ci.yml/badge.svg) ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-green)
 
 Projeto de **Engenharia de Dados**: um pipeline ETL modular que lê dados brutos
 "sujos", limpa, transforma e carrega em um data warehouse local (SQLite),
